@@ -1,0 +1,6 @@
+{
+  "name": "HireWise AI (NexHire)",
+  "description": "Smart Recruitment. Better Careers. AI-powered two-sided recruitment and career assistance platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
